@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Galaxy Medical - Online pharmacy and healthcare store portfolio project"
+    >
+
+    <title>
+        Galaxy Medical - Your Online Pharmacy
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="./stylesheet.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="site-header">
+
+
+    <!-- Announcement Bar -->
+
+    <div class="announcement">
+
+        Your Health, Our Priority |
+        Welcome To Galaxy Medical
+
+    </div>
+
+
+
+    <!-- Main Header -->
+
+    <div class="container header-main">
+
+
+        <!-- Logo -->
+
+        <a
+            href="#home"
+            class="logo"
+        >
+
+            <span class="logo-icon">
+                +
+            </span>
+
+            Galaxy <span>Medical</span>
+
+        </a>
+
+
+
+        <!-- Search -->
+
+        <div class="search-bar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search medicines & healthcare products..."
+                aria-label="Search products"
+            >
+
+            <button
+                type="button"
+                id="searchButton"
+            >
+                Search
+            </button>
+
+        </div>
+
+
+
+        <!-- Login + Cart -->
+
+        <div class="header-actions">
+
+
+            <!-- Login -->
+
+            <a
+                href="#"
+                class="account-btn"
+                id="openLogin"
+            >
+
+                <svg
+                    class="action-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                >
+
+                    <path
+                        d="M12 12a4 4 0 1 0 0-8
+                        4 4 0 0 0 0 8Zm0 2
+                        c-4.4 0-8 2.2-8 5v1h16v-1
+                        c0-2.8-3.6-5-8-5Z"
+                    />
+
+                </svg>
+
+                <span>
+                    Login
+                </span>
+
+            </a>
+
+
+
+            <!-- Cart -->
+
+            <a
+                href="#"
+                class="cart-btn"
+                id="openCart"
+            >
+
+                <svg
+                    class="action-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                >
+
+                    <path
+                        d="M3 4h2l2.2 10.2
+                        c.2.9 1 1.5 1.9 1.5h8.8
+                        c.9 0 1.7-.6 1.9-1.5L21 8H7"
+                    />
+
+                    <circle
+                        cx="10"
+                        cy="20"
+                        r="1.5"
+                    ></circle>
+
+                    <circle
+                        cx="18"
+                        cy="20"
+                        r="1.5"
+                    ></circle>
+
+                </svg>
+
+                <span>
+                    Cart
+                </span>
+
+                <span
+                    class="cart-count"
+                    id="cartCount"
+                >
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Mobile Menu Button -->
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+        >
+            ☰
+        </button>
+
+    </div>
+
+
+
+    <!-- Navigation Links -->
+
+    <nav
+        class="primary-nav"
+        id="primary-nav"
+    >
+
+        <div class="container nav-links">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#products">
+                Medicines
+            </a>
+
+            <a href="#categories">
+                Healthcare
+            </a>
+
+            <a href="#categories">
+                Personal Care
+            </a>
+
+            <a href="#categories">
+                First Aid
+            </a>
+
+            <a href="#contact">
+                Contact Us
+            </a>
+
+        </div>
+
+    </nav>
+
+
+</header>
+
+
+
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main>
+
+
+
+<!-- =====================================================
+     HERO SECTION
+===================================================== -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-content">
+
+
+        <!-- Left Video -->
+
+        <div class="hero-video-side">
+
+            <video
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+            >
+
+                <source
+                    src="assets/medical_intro.mp4"
+                    type="video/mp4"
+                >
+
+                Your browser does not support HTML video.
+
+            </video>
+
+        </div>
+
+
+
+        <!-- Right Content -->
+
+        <div class="hero-text">
+
+            <p class="hero-label">
+
+                Healthcare Made Simpler 
+
+            </p>
+
+
+            <h1>
+
+                Your trusted pharmacy,
+                delivered to your doorstep.
+
+            </h1>
+
+
+            <p class="hero-description">
+
+                Shop medicines, healthcare essentials,
+                personal care products and wellness
+                products from one convenient platform.
+
+            </p>
+
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#products"
+                    class="btn btn-primary"
+                >
+                    Shop Medicines
+                </a>
+
+                <a
+                    href="#categories"
+                    class="btn btn-secondary"
+                >
+                    Explore Products
+                </a>
+
+            </div>
+
+
+
+            <div class="hero-features">
+
+                <span>
+                    ✓ Genuine Products
+                </span>
+
+                <span>
+                    ✓ Secure Ordering
+                </span>
+
+                <span>
+                    ✓ Fast Delivery
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SHOP BY CATEGORY
+===================================================== -->
+
+<section
+    class="categories-section"
+    id="categories"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="section-label">
+                    Explore our store
+                </p>
+
+                <h2>
+                    Shop by Category
+                </h2>
+
+            </div>
+
+
+            <a
+                href="#products"
+                class="view-all"
+            >
+                View all products →
+            </a>
+
+        </div>
+
+
+
+        <div class="category-grid">
+
+
+            <!-- Medicines -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    Rx
+                </div>
+
+                <h3>
+                    Medicines
+                </h3>
+
+                <p>
+                    Browse pharmacy products
+                    and everyday medicines.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+
+            <!-- First Aid -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    +
+                </div>
+
+                <h3>
+                    First Aid
+                </h3>
+
+                <p>
+                    Essential first-aid and
+                    emergency care products.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+
+            <!-- Personal Care -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    PC
+                </div>
+
+                <h3>
+                    Personal Care
+                </h3>
+
+                <p>
+                    Daily hygiene, skincare
+                    and personal essentials.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+
+            <!-- Wellness -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    W
+                </div>
+
+                <h3>
+                    Health & Wellness
+                </h3>
+
+                <p>
+                    Products supporting your
+                    everyday wellness routine.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+
+            <!-- Baby Care -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    BC
+                </div>
+
+                <h3>
+                    Baby Care
+                </h3>
+
+                <p>
+                    Gentle baby care and
+                    everyday essentials.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+
+            <!-- Medical Devices -->
+
+            <a
+                href="#products"
+                class="category-card"
+            >
+
+                <div class="category-icon">
+                    MD
+                </div>
+
+                <h3>
+                    Medical Devices
+                </h3>
+
+                <p>
+                    Healthcare devices and
+                    monitoring essentials.
+                </p>
+
+                <span>
+                    Explore →
+                </span>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURED PRODUCTS
+===================================================== -->
+
+<section
+    class="products-section"
+    id="products"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="section-label">
+                    Popular choices
+                </p>
+
+                <h2>
+                    Featured Products
+                </h2>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- JavaScript inserts products here -->
+
+        <div
+            class="products-grid"
+            id="productsGrid"
+        ></div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PRESCRIPTION SECTION
+===================================================== -->
+
+<section class="prescription-section">
+
+    <div class="container prescription-content">
+
+
+        <!-- Left -->
+
+        <div class="prescription-text">
+
+            <p class="section-label">
+                Prescription Support
+            </p>
+
+
+            <h2>
+                Need a prescription medicine?
+            </h2>
+
+
+            <p>
+
+                Prescription medicines require verification
+                before an order can be processed.
+
+                This upload feature is part of the
+                portfolio demonstration.
+
+            </p>
+
+
+            <button
+                type="button"
+                class="btn btn-primary"
+                id="prescriptionButton"
+            >
+                Upload Prescription
+            </button>
+
+
+            <input
+                type="file"
+                id="prescriptionInput"
+                accept="image/*,.pdf"
+                hidden
+            >
+
+
+            <p
+                class="upload-message"
+                id="uploadMessage"
+            ></p>
+
+        </div>
+
+
+
+        <!-- Right -->
+
+        <div class="prescription-card">
+
+            <div class="prescription-icon">
+                Rx
+            </div>
+
+
+            <h3>
+                Simple Verification Process
+            </h3>
+
+
+            <p>
+                Upload Prescription
+            </p>
+
+            <span>
+                ↓
+            </span>
+
+
+            <p>
+                Prescription Verification
+            </p>
+
+            <span>
+                ↓
+            </span>
+
+
+            <p>
+                Order Processing
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+
+<section class="why-section">
+
+    <div class="container">
+
+
+        <div class="center-heading">
+
+            <p class="section-label">
+                Why Galaxy Medical?
+            </p>
+
+
+            <h2>
+                Healthcare you can rely on
+            </h2>
+
+
+            <p>
+
+                Designed to make everyday healthcare
+                shopping simple and convenient.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="benefits-grid">
+
+
+            <!-- Benefit 1 -->
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ✓
+                </div>
+
+                <h3>
+                    Trusted Products
+                </h3>
+
+                <p>
+                    Carefully organised healthcare
+                    and personal care products.
+                </p>
+
+            </div>
+
+
+
+            <!-- Benefit 2 -->
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ⚡
+                </div>
+
+                <h3>
+                    Quick Ordering
+                </h3>
+
+                <p>
+                    Simple product discovery
+                    and convenient ordering.
+                </p>
+
+            </div>
+
+
+
+            <!-- Benefit 3 -->
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    🔒
+                </div>
+
+                <h3>
+                    Secure Experience
+                </h3>
+
+                <p>
+                    Designed with customer privacy
+                    and account security in mind.
+                </p>
+
+            </div>
+
+
+
+            <!-- Benefit 4 -->
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ☎
+                </div>
+
+                <h3>
+                    Customer Support
+                </h3>
+
+                <p>
+                    Support for product and
+                    order-related questions.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROMOTIONAL SECTION
+===================================================== -->
+
+<section class="promo-section">
+
+    <div class="container promo-box">
+
+
+        <div>
+
+            <p>
+                Galaxy Medical
+            </p>
+
+            <h2>
+
+                Everyday healthcare,
+                whenever you need it.
+
+            </h2>
+
+        </div>
+
+
+
+        <a
+            href="#products"
+            class="btn promo-button"
+        >
+            Shop Now
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    class="contact-section"
+    id="contact"
+>
+
+    <div class="container contact-grid">
+
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+
+            <p class="section-label">
+                Get in touch
+            </p>
+
+
+            <h2>
+                How can we help?
+            </h2>
+
+
+            <p>
+
+                Have a question about our products,
+                orders or services?
+
+                Send us a message.
+
+            </p>
+
+
+
+            <div class="contact-details">
+
+                <p>
+
+                    <strong>
+                        Email:
+                    </strong>
+
+                    Galaxymedical10@gmail.com
+
+                </p>
+
+
+                <p>
+
+                    <strong>
+                        Phone:
+                    </strong>
+
+                    <br>
+
+                    +91-8269368629
+
+                    <br>
+
+                    +91-9425368629
+
+                </p>
+
+
+                <p>
+
+                    <strong>
+                        Hours:
+                    </strong>
+
+                    9:00 AM – 10:30 PM
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Contact Form -->
+
+        <form
+            class="contact-form"
+            id="contactForm"
+        >
+
+
+            <div class="form-group">
+
+                <label for="name">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your name"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your email"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="How can we help?"
+                    required
+                ></textarea>
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="btn btn-primary"
+            >
+                Send Message
+            </button>
+
+
+
+            <p
+                class="form-message"
+                id="formMessage"
+            ></p>
+
+
+        </form>
+
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <!-- Brand -->
+
+        <div class="footer-brand">
+
+            <a
+                href="#home"
+                class="footer-logo"
+            >
+                Galaxy Medical
+            </a>
+
+
+            <p>
+
+                A modern pharmacy and healthcare
+                shopping experience.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- Shop -->
+
+        <div class="footer-column">
+
+            <h3>
+                Shop
+            </h3>
+
+            <a href="#products">
+                Products
+            </a>
+
+            <a href="#categories">
+                Healthcare
+            </a>
+
+            <a href="#categories">
+                Personal Care
+            </a>
+
+        </div>
+
+
+
+        <!-- Help -->
+
+        <div class="footer-column">
+
+            <h3>
+                Help
+            </h3>
+
+            <a href="#contact">
+                Contact Us
+            </a>
+
+            <a href="#">
+                FAQs
+            </a>
+
+            <a href="#">
+                Delivery Information
+            </a>
+
+        </div>
+
+
+
+        <!-- Information -->
+
+        <div class="footer-column">
+
+            <h3>
+                Information
+            </h3>
+
+            <a href="#">
+                About Us
+            </a>
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+            <a href="#">
+                Terms
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="container footer-bottom">
+
+        <p>
+
+            ©
+            <span id="currentYear"></span>
+
+            Galaxy Medical.
+
+            Portfolio demonstration project.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     CART DRAWER
+===================================================== -->
+
+<div
+    class="cart-drawer"
+    id="cartDrawer"
+>
+
+    <div
+        class="cart-overlay"
+        id="cartOverlay"
+    ></div>
+
+
+
+    <aside class="cart-panel">
+
+
+        <!-- Cart Header -->
+
+        <div class="cart-header">
+
+            <div>
+
+                <p class="mini-label">
+                    Galaxy Medical
+                </p>
+
+                <h2>
+                    Your Cart
+                </h2>
+
+            </div>
+
+
+            <button
+                class="close-button"
+                id="closeCart"
+                type="button"
+                aria-label="Close cart"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+
+        <!-- Cart Items -->
+
+        <div
+            class="cart-items"
+            id="cartItems"
+        ></div>
+
+
+
+        <!-- Cart Footer -->
+
+        <div class="cart-footer">
+
+            <div class="cart-total-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cartSubtotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <p class="cart-note">
+
+                Demo checkout only.
+                No real payment will be processed.
+
+            </p>
+
+
+            <button
+                class="btn btn-primary btn-full"
+                id="checkoutButton"
+                type="button"
+            >
+                Demo Checkout
+            </button>
+
+        </div>
+
+
+    </aside>
+
+</div>
+
+
+
+<!-- =====================================================
+     LOGIN / SIGN UP MODAL
+===================================================== -->
+
+<div
+    class="modal-backdrop"
+    id="loginModal"
+>
+
+    <div class="modal-card auth-card">
+
+
+        <!-- Close -->
+
+        <button
+            class="close-button modal-close"
+            id="closeLogin"
+            type="button"
+            aria-label="Close login"
+        >
+            ×
+        </button>
+
+
+
+        <p class="section-label">
+            Galaxy Medical
+        </p>
+
+
+        <h2 id="authTitle">
+            Welcome Back
+        </h2>
+
+
+        <p class="modal-description">
+
+            Sign in to access your
+            demo account and orders.
+
+        </p>
+
+
+
+        <!-- Login / Signup Tabs -->
+
+        <div class="auth-tabs">
+
+            <button
+                type="button"
+                class="auth-tab active"
+                data-mode="login"
+            >
+                Login
+            </button>
+
+
+            <button
+                type="button"
+                class="auth-tab"
+                data-mode="signup"
+            >
+                Sign Up
+            </button>
+
+        </div>
+
+
+
+        <!-- Form -->
+
+        <form id="authForm">
+
+
+            <!-- Name appears on Signup -->
+
+            <div
+                class="form-group signup-only"
+                id="nameField"
+            >
+
+                <label for="authName">
+                    Name
+                </label>
+
+
+                <input
+                    id="authName"
+                    type="text"
+                    placeholder="Your name"
+                    autocomplete="name"
+                >
+
+            </div>
+
+
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label for="authEmail">
+                    Email
+                </label>
+
+
+                <input
+                    id="authEmail"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+            </div>
+
+
+
+            <!-- Password -->
+
+            <div class="form-group">
+
+                <label for="authPassword">
+                    Password
+                </label>
+
+
+                <input
+                    id="authPassword"
+                    type="password"
+                    placeholder="Demo password"
+                    minlength="6"
+                    required
+                >
+
+            </div>
+
+
+
+            <p class="demo-warning">
+
+                Demo authentication only.
+                Don't enter a password you use elsewhere.
+
+            </p>
+
+
+
+            <button
+                class="btn btn-primary btn-full"
+                type="submit"
+                id="authSubmit"
+            >
+                Login
+            </button>
+
+
+        </form>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     PRODUCT DETAILS MODAL
+===================================================== -->
+
+<div
+    class="modal-backdrop"
+    id="productModal"
+>
+
+    <div class="modal-card product-modal-card">
+
+
+        <!-- Close -->
+
+        <button
+            class="close-button modal-close"
+            id="closeProduct"
+            type="button"
+            aria-label="Close product details"
+        >
+            ×
+        </button>
+
+
+
+        <div class="product-modal-grid">
+
+
+            <!-- Product Visual -->
+
+            <div class="modal-product-visual">
+
+                <div
+                    class="modal-product-icon"
+                    id="modalProductIcon"
+                >
+                    +
+                </div>
+
+            </div>
+
+
+
+            <!-- Product Information -->
+
+            <div>
+
+                <p
+                    class="product-category"
+                    id="modalProductCategory"
+                ></p>
+
+
+                <h2
+                    id="modalProductName"
+                ></h2>
+
+
+                <p
+                    class="modal-price"
+                    id="modalProductPrice"
+                ></p>
+
+
+                <p
+                    class="modal-product-description"
+                    id="modalProductDescription"
+                ></p>
+
+
+
+                <div class="product-meta">
+
+                    <span>
+                        ✓ Available
+                    </span>
+
+                    <span>
+                        ✓ Demo product
+                    </span>
+
+                </div>
+
+
+
+                <button
+                    class="btn btn-primary"
+                    id="modalAddCart"
+                    type="button"
+                >
+                    Add to Cart
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     TOAST NOTIFICATION
+===================================================== -->
+
+<div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+></div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="./script.js"></script>
+
+
+</body>
+
+</html>
